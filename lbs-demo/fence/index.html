@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iron Prairie Fence Co. | Fence Installation &amp; Repair in DFW (Demo)</title>
+<meta name="description" content="Demo website by Legacy Business Solutions: a fictional DFW fence company showing a mobile-first site with tap-to-call, free quote form and reviews.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--wood:#8a5a2b;--wood-d:#5e3b1a;--ink:#1d232b;--muted:#5b6672;--bg:#faf8f4;--card:#fff;--line:#e6e0d6;--accent:#e0682b;--accent-d:#c2541c;--green:#2f7d4f;}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;padding-bottom:72px}
+a{color:inherit}img,svg{max-width:100%;display:block}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.demo-ribbon{background:#1d232b;color:#fff;font-size:13px;text-align:center;padding:6px 16px}
+header.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:18px;text-decoration:none}
+.logo svg{width:34px;height:34px}
+.top-call{background:var(--accent);color:#fff;text-decoration:none;font-weight:800;padding:10px 14px;border-radius:10px;white-space:nowrap}
+.top-call:hover{background:var(--accent-d)}
+.hero{background:linear-gradient(160deg,#2c3a2f 0%,#1d232b 100%);color:#fff;padding:36px 0 44px}
+.hero .wrap{display:grid;gap:28px}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.15fr .85fr;align-items:start}.hero{padding:64px 0}}
+.badge{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 12px;font-size:13px;margin-bottom:12px}
+h1{font-size:clamp(30px,6vw,48px);line-height:1.1;margin:0 0 14px}
+.hero p.lead{font-size:18px;opacity:.92;margin:0 0 20px}
+.offer{background:#f6c453;color:#1d232b;border-radius:12px;padding:12px 14px;font-weight:600;margin-bottom:20px}
+.btn-call{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--accent);color:#fff;text-decoration:none;font-size:20px;font-weight:800;padding:18px;border-radius:14px;box-shadow:0 6px 18px rgba(224,104,43,.35)}
+.btn-call:hover{background:var(--accent-d)}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:14px;opacity:.9}
+.quote{background:var(--card);color:var(--ink);border-radius:16px;padding:20px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.quote h2{margin:0 0 4px;font-size:22px}.quote .sub{color:var(--muted);margin:0 0 14px;font-size:14px}
+label{display:block;font-size:14px;font-weight:600;margin:10px 0 4px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:12px;border:1px solid #cfc7ba;border-radius:10px;background:#fff}
+textarea{min-height:80px;resize:vertical}
+.btn{display:block;width:100%;border:0;cursor:pointer;background:var(--green);color:#fff;font-weight:800;font-size:18px;padding:15px;border-radius:12px;margin-top:14px}
+.btn:hover{filter:brightness(1.08)}
+.fine{font-size:12px;color:var(--muted);margin-top:8px}
+.thanks{display:none;background:#eaf6ee;border:1px solid #b7dfc4;color:#1c5a35;border-radius:10px;padding:14px;margin-top:12px}
+section{padding:52px 0}
+h2.sec{font-size:clamp(24px,4.5vw,34px);margin:0 0 8px}
+.sec-sub{color:var(--muted);margin:0 0 26px}
+.grid{display:grid;gap:16px}
+@media(min-width:640px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.g3{grid-template-columns:1fr 1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{margin:8px 0 6px;font-size:19px}.card p{margin:0;color:var(--muted)}
+.ico{width:44px;height:44px;border-radius:10px;background:#f3e7da;display:flex;align-items:center;justify-content:center;font-size:22px}
+.price{margin-top:10px;font-weight:600;color:var(--wood-d);font-size:14px}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ba{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.ba .pair{display:grid;grid-template-columns:1fr 1fr}
+.ba .tag{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;font-weight:700;padding:3px 8px;border-radius:6px}
+.ba .pic{position:relative}
+.ba .cap{padding:12px 14px;font-size:14px}.ba .cap b{display:block}
+.steps{counter-reset:s}.step{position:relative;padding-left:52px}
+.step:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;background:var(--wood);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.cities{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.cities li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:15px}
+.review .stars{color:#e8a317;font-size:18px;letter-spacing:2px}
+.review p{color:var(--ink);margin:8px 0}.review .who{color:var(--muted);font-size:14px}
+.sample{display:inline-block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;background:#eee;color:#666;border-radius:4px;padding:2px 6px;margin-left:6px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+summary{font-weight:600;cursor:pointer;font-size:17px}details p{color:var(--muted);margin:10px 0 0}
+.cta-band{background:var(--wood-d);color:#fff;text-align:center;padding:44px 0}
+.cta-band h2{margin:0 0 10px;font-size:clamp(24px,4.5vw,32px)}
+.cta-band .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:18px}
+.cta-band a{text-decoration:none;font-weight:800;padding:14px 22px;border-radius:12px}
+.cta-band .a1{background:var(--accent);color:#fff}.cta-band .a2{background:#fff;color:var(--ink)}
+footer{background:#14181d;color:#aab3bd;font-size:14px;padding:30px 0 40px}
+footer .demo{margin-top:14px;font-size:12px;opacity:.8}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;box-shadow:0 -4px 16px rgba(0,0,0,.15)}
+.sticky a{text-align:center;text-decoration:none;font-weight:800;padding:16px 8px;font-size:17px}
+.sticky .c{background:var(--accent);color:#fff}.sticky .q{background:var(--green);color:#fff}
+@media(min-width:900px){.sticky{display:none}body{padding-bottom:0}}
+</style>
+</head>
+<body>
+
+<div class="demo-ribbon">Sample website for a fictional company &middot; built by Legacy Business Solutions</div>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Iron Prairie Fence Co. home">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#8a5a2b"/><g fill="#f6e7d4"><path d="M8 14l3-4 3 4v18H8z"/><path d="M17 14l3-4 3 4v18h-6z"/><path d="M26 14l3-4 3 4v18h-6z"/></g><rect x="6" y="18" width="28" height="3" fill="#5e3b1a"/><rect x="6" y="26" width="28" height="3" fill="#5e3b1a"/></svg>
+    Iron Prairie Fence Co.
+  </a>
+  <a class="top-call" href="tel:+14692840296">&#9742; Call now</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="badge">&#9733; Locally owned &middot; Serving all of DFW</span>
+    <h1>New fence, done right in about a week.</h1>
+    <p class="lead">Cedar, iron and pipe fences, gates and storm repairs for homes across Dallas&ndash;Fort Worth. Free on-site estimate, written price, no surprises.</p>
+    <div class="offer">&#127873; Winter booking special: <b>$250 off</b> any new fence over 100 ft when you book before March 1. Beat the spring rush.</div>
+    <a class="btn-call" href="tel:+14692840296">&#9742; Tap to call (469) 284-0296</a>
+    <div class="trust"><span>&#10003; Licensed &amp; insured</span><span>&#10003; 5-year workmanship warranty</span><span>&#10003; Financing available</span></div>
+  </div>
+
+  <div class="quote" id="quote">
+    <h2>Get a free quote</h2>
+    <p class="sub">Takes 30 seconds. We text you back within minutes.</p>
+    <form id="qform" autocomplete="on">
+      <label for="n">Name</label><input id="n" name="name" required autocomplete="name">
+      <label for="p">Mobile phone</label><input id="p" name="phone" type="tel" required autocomplete="tel" inputmode="tel">
+      <label for="z">ZIP code</label><input id="z" name="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code">
+      <label for="t">What do you need?</label>
+      <select id="t" name="type"><option>New wood fence</option><option>Iron / ornamental fence</option><option>Gate or automatic gate</option><option>Fence repair / storm damage</option><option>Staining &amp; sealing</option><option>Something else</option></select>
+      <label for="m">Anything else? (optional)</label><textarea id="m" name="message" placeholder="About how many feet? Pets? HOA rules?"></textarea>
+      <button class="btn" type="submit">Get my free quote &rarr;</button>
+      <p class="fine">By submitting you agree to be contacted by text or phone about your quote. Reply STOP to opt out.</p>
+      <div class="thanks" id="thanks" role="status"><b>Thanks! (demo)</b><br>On a live site this request lands in the owner's CRM instantly, the customer gets a text back in seconds, and the owner gets a phone alert.</div>
+    </form>
+  </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <h2 class="sec">What we build</h2>
+  <p class="sec-sub">One crew, start to finish. No subcontractors.</p>
+  <div class="grid g3">
+    <div class="card"><div class="ico">&#129717;</div><h3>Cedar privacy fences</h3><p>6 ft and 8 ft board-on-board or side-by-side, steel posts set in concrete.</p><div class="price">Typical: $28&ndash;$45 per ft</div></div>
+    <div class="card"><div class="ico">&#9881;</div><h3>Iron &amp; ornamental</h3><p>Pool-code iron, decorative panels and pipe fence for acreage.</p><div class="price">Typical: $35&ndash;$60 per ft</div></div>
+    <div class="card"><div class="ico">&#128682;</div><h3>Gates &amp; automatic openers</h3><p>Walk gates, double drive gates, solar or wired openers and keypads.</p><div class="price">Quoted on site</div></div>
+    <div class="card"><div class="ico">&#127786;</div><h3>Storm &amp; repair</h3><p>Leaning sections, broken posts and pickets after wind or freezes. Fast scheduling.</p><div class="price">Most repairs: 1 visit</div></div>
+    <div class="card"><div class="ico">&#127912;</div><h3>Stain &amp; seal</h3><p>Pro-grade semi-transparent stain that keeps cedar looking new for years.</p><div class="price">Typical: $1.50&ndash;$3 per sq ft</div></div>
+    <div class="card"><div class="ico">&#128176;</div><h3>Easy financing</h3><p>Low monthly payments on approved credit. Ask during your estimate.</p><div class="price">Same-day answers</div></div>
+  </div>
+  <p class="fine" style="margin-top:12px">Prices are sample ranges for this demo.</p>
+</div></section>
+
+<section class="alt" id="projects"><div class="wrap">
+  <h2 class="sec">Recent projects</h2>
+  <p class="sec-sub">Before and after. (Illustrations for this demo; a real site uses the owner's own job photos.)</p>
+  <div class="grid g3" id="gallery"></div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <h2 class="sec">How it works</h2>
+  <p class="sec-sub">Most fences are finished within 7&ndash;10 days of your estimate.</p>
+  <div class="grid g3 steps">
+    <div class="card step"><h3>Free estimate</h3><p>We measure, check property lines and HOA rules, and give you a written price on the spot.</p></div>
+    <div class="card step"><h3>Pick your style</h3><p>Wood, iron or pipe. We handle permits and call 811 to mark utilities.</p></div>
+    <div class="card step"><h3>Install &amp; clean up</h3><p>Most jobs take 1&ndash;2 days. We haul off the old fence and leave the yard clean.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="areas"><div class="wrap">
+  <h2 class="sec">Areas we serve</h2>
+  <p class="sec-sub">Dallas&ndash;Fort Worth and surrounding cities.</p>
+  <ul class="cities">
+    <li>Dallas</li><li>Fort Worth</li><li>Arlington</li><li>Irving</li><li>Grand Prairie</li><li>Garland</li><li>Plano</li><li>Frisco</li><li>McKinney</li><li>Mesquite</li><li>Carrollton</li><li>Lewisville</li><li>Mansfield</li><li>Keller</li><li>North Richland Hills</li><li>Grapevine</li><li>Euless</li><li>Bedford</li><li>Burleson</li><li>Cedar Hill</li><li>DeSoto</li><li>Rowlett</li><li>Allen</li><li>Richardson</li>
+  </ul>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+  <h2 class="sec">What customers say <span class="sample">Sample text</span></h2>
+  <p class="sec-sub">Example reviews written for this demo, not from real customers. A live site pulls in the owner's real Google reviews.</p>
+  <div class="grid g3">
+    <div class="card review"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"Called on a Monday, they texted me back in two minutes and had a price to me by Wednesday. Fence was up by Friday."</p><div class="who">Sample review &middot; Arlington</div></div>
+    <div class="card review"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"After the ice storm half our fence was down. They came out the next day and fixed it in one visit."</p><div class="who">Sample review &middot; Keller</div></div>
+    <div class="card review"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"Clear written quote, no upsell, and they cleaned up better than they found it. The new gate works great."</p><div class="who">Sample review &middot; Garland</div></div>
+  </div>
+</div></section>
+
+<section class="alt" id="faq"><div class="wrap">
+  <h2 class="sec">Questions</h2>
+  <p class="sec-sub">Quick answers. Still curious? Just call or text.</p>
+  <details><summary>How much does a new fence cost?</summary><p>Most 6 ft cedar backyard fences in DFW land between $3,500 and $7,000 depending on length, gates and post type. Your estimate is free and in writing.</p></details>
+  <details><summary>How long does it take?</summary><p>Usually 7&ndash;10 days from estimate to finished fence. The install itself is 1&ndash;2 days for most homes.</p></details>
+  <details><summary>Do you handle HOA approval and permits?</summary><p>Yes. We give you the drawing and materials list your HOA asks for and pull city permits where they're needed.</p></details>
+  <details><summary>Is winter a good time to build a fence?</summary><p>Yes. Ground work is easier to schedule, crews have openings, and you skip the spring waitlist.</p></details>
+  <details><summary>Do you offer a warranty?</summary><p>Every install comes with a 5-year workmanship warranty, plus the manufacturer's warranty on materials.</p></details>
+  <details><summary>Do you offer financing?</summary><p>Yes, on approved credit, with low monthly payments. Ask about it at your estimate.</p></details>
+</div></section>
+
+<section class="cta-band"><div class="wrap">
+  <h2>Ready for a fence that lasts?</h2>
+  <p>Free estimate. Written price. Winter booking special ends March 1.</p>
+  <div class="row"><a class="a1" href="tel:+14692840296">&#9742; Call (469) 284-0296</a><a class="a2" href="#quote">Get a free quote</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <b style="color:#fff">Iron Prairie Fence Co.</b> &middot; Dallas&ndash;Fort Worth, TX &middot; Mon&ndash;Sat 7am&ndash;7pm
+  <div class="demo">Demo site by Legacy Business Solutions. Iron Prairie Fence Co. is a fictional company; reviews, prices and pictures are samples. The phone number rings Legacy Business Solutions so you can test the missed-call text-back.</div>
+</div></footer>
+
+<nav class="sticky" aria-label="Quick actions"><a class="c" href="tel:+14692840296">&#9742; Call</a><a class="q" href="#quote">Free quote</a></nav>
+
+<script>
+// Before/after illustrations (inline SVG, no photos)
+(function(){
+  function scene(after,kind){
+    var sky=after?'#bfe3f5':'#cfd8de',grass=after?'#7fb85a':'#a3a37a',s='';
+    s+='<svg viewBox="0 0 200 130" role="img" aria-label="'+(after?'After':'Before')+' illustration"><rect width="200" height="130" fill="'+sky+'"/><rect y="92" width="200" height="38" fill="'+grass+'"/>';
+    s+='<rect x="120" y="40" width="60" height="52" fill="#e9dcc7"/><polygon points="115,42 150,18 185,42" fill="#8b4a3c"/><rect x="142" y="66" width="14" height="26" fill="#6b4a2f"/>';
+    if(kind==='wood'){
+      if(after){for(var i=0;i<20;i++){s+='<rect x="'+(i*10)+'" y="50" width="9.5" height="46" fill="'+(i%2?'#b07a45':'#a46d3a')+'"/>';}s+='<rect y="60" width="200" height="3" fill="#7a4f27"/><rect y="84" width="200" height="3" fill="#7a4f27"/>';}
+      else{for(var j=0;j<20;j++){var r=(j%5===2)?18:(j%7===3?-14:0);if(j%6===4)continue;s+='<rect x="'+(j*10)+'" y="'+(56+Math.abs(r)/3)+'" width="8" height="40" fill="#8f8a80" transform="rotate('+r+' '+(j*10+4)+' 96)"/>';}}
+    }else if(kind==='iron'){
+      if(after){for(var k=0;k<25;k++){s+='<rect x="'+(k*8+2)+'" y="54" width="2" height="42" fill="#222"/><circle cx="'+(k*8+3)+'" cy="53" r="2" fill="#222"/>';}s+='<rect y="60" width="200" height="2.5" fill="#222"/><rect y="88" width="200" height="2.5" fill="#222"/>';}
+      else{s+='<path d="M0 80 L200 80" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="4 3"/>';for(var m=0;m<10;m++){s+='<rect x="'+(m*20+8)+'" y="72" width="3" height="24" fill="#7a7a7a"/>';}}
+    }else{
+      if(after){for(var g=0;g<20;g++){s+='<rect x="'+(g*10)+'" y="50" width="9.5" height="46" fill="'+(g%2?'#b07a45':'#a46d3a')+'"/>';}s+='<rect x="60" y="48" width="56" height="48" fill="#5e3b1a"/><path d="M62 52 L114 94 M114 52 L62 94" stroke="#8a5a2b" stroke-width="3"/><rect x="87" y="48" width="2" height="48" fill="#3a2410"/>';}
+      else{for(var h=0;h<20;h++){if(h>=6&&h<=11)continue;s+='<rect x="'+(h*10)+'" y="52" width="9" height="44" fill="#8f8a80"/>';}s+='<rect x="64" y="70" width="40" height="26" fill="#8f8a80" transform="rotate(-24 64 96)"/>';}
+    }
+    return s+'</svg>';
+  }
+  var jobs=[['wood','Storm-damaged fence replaced','Arlington &middot; 160 ft 6 ft cedar, steel posts'],['iron','Pool-code iron fence','Frisco &middot; 120 ft black iron, self-closing gate'],['gate','New double drive gate','Mansfield &middot; 12 ft cedar gate on steel frame']];
+  var h='';jobs.forEach(function(j){h+='<div class="ba"><div class="pair"><div class="pic">'+scene(false,j[0])+'<span class="tag">Before</span></div><div class="pic">'+scene(true,j[0])+'<span class="tag">After</span></div></div><div class="cap"><b>'+j[1]+'</b>'+j[2]+'</div></div>';});
+  document.getElementById('gallery').innerHTML=h;
+})();
+// Quote form: demo-only confirmation (no data is sent anywhere from this page)
+document.getElementById('qform').addEventListener('submit',function(e){e.preventDefault();document.getElementById('thanks').style.display='block';this.querySelector('button').disabled=true;});
+</script>
+</body>
+</html>
