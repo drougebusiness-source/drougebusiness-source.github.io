@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cedar Ridge Lawn &amp; Landscape | Lawn Care, Landscaping &amp; Irrigation in DFW (Demo)</title>
+<meta name="description" content="Demo website by Legacy Business Solutions: a fictional DFW landscaping company showing a mobile-first site with tap-to-call, free quote form and reviews.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--wood:#3f7d3a;--wood-d:#24502a;--ink:#1d232b;--muted:#5b6672;--bg:#faf8f4;--card:#fff;--line:#e6e0d6;--accent:#e0682b;--accent-d:#c2541c;--green:#2f7d4f;}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;padding-bottom:72px}
+a{color:inherit}img,svg{max-width:100%;display:block}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.demo-ribbon{background:#1d232b;color:#fff;font-size:13px;text-align:center;padding:6px 16px}
+header.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:18px;text-decoration:none}
+.logo svg{width:34px;height:34px}
+.top-call{background:var(--accent);color:#fff;text-decoration:none;font-weight:800;padding:10px 14px;border-radius:10px;white-space:nowrap}
+.top-call:hover{background:var(--accent-d)}
+.hero{background:linear-gradient(160deg,#24402a 0%,#1d232b 100%);color:#fff;padding:36px 0 44px}
+.hero .wrap{display:grid;gap:28px}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.15fr .85fr;align-items:start}.hero{padding:64px 0}}
+.badge{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 12px;font-size:13px;margin-bottom:12px}
+h1{font-size:clamp(30px,6vw,48px);line-height:1.1;margin:0 0 14px}
+.hero p.lead{font-size:18px;opacity:.92;margin:0 0 20px}
+.offer{background:#f6c453;color:#1d232b;border-radius:12px;padding:12px 14px;font-weight:600;margin-bottom:20px}
+.btn-call{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--accent);color:#fff;text-decoration:none;font-size:20px;font-weight:800;padding:18px;border-radius:14px;box-shadow:0 6px 18px rgba(224,104,43,.35)}
+.btn-call:hover{background:var(--accent-d)}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:14px;opacity:.9}
+.quote{background:var(--card);color:var(--ink);border-radius:16px;padding:20px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.quote h2{margin:0 0 4px;font-size:22px}.quote .sub{color:var(--muted);margin:0 0 14px;font-size:14px}
+label{display:block;font-size:14px;font-weight:600;margin:10px 0 4px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:12px;border:1px solid #cfc7ba;border-radius:10px;background:#fff}
+textarea{min-height:80px;resize:vertical}
+.btn{display:block;width:100%;border:0;cursor:pointer;background:var(--green);color:#fff;font-weight:800;font-size:18px;padding:15px;border-radius:12px;margin-top:14px}
+.btn:hover{filter:brightness(1.08)}
+.fine{font-size:12px;color:var(--muted);margin-top:8px}
+.thanks{display:none;background:#eaf6ee;border:1px solid #b7dfc4;color:#1c5a35;border-radius:10px;padding:14px;margin-top:12px}
+section{padding:52px 0}
+h2.sec{font-size:clamp(24px,4.5vw,34px);margin:0 0 8px}
+.sec-sub{color:var(--muted);margin:0 0 26px}
+.grid{display:grid;gap:16px}
+@media(min-width:640px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.g3{grid-template-columns:1fr 1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{margin:8px 0 6px;font-size:19px}.card p{margin:0;color:var(--muted)}
+.ico{width:44px;height:44px;border-radius:10px;background:#f3e7da;display:flex;align-items:center;justify-content:center;font-size:22px}
+.price{margin-top:10px;font-weight:600;color:var(--wood-d);font-size:14px}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ba{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.ba .pair{display:grid;grid-template-columns:1fr 1fr}
+.ba .tag{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;font-weight:700;padding:3px 8px;border-radius:6px}
+.ba .pic{position:relative}
+.ba .cap{padding:12px 14px;font-size:14px}.ba .cap b{display:block}
+.steps{counter-reset:s}.step{position:relative;padding-left:52px}
+.step:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;background:var(--wood);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.cities{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.cities li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:15px}
+.review .stars{color:#e8a317;font-size:18px;letter-spacing:2px}
+.review p{color:var(--ink);margin:8px 0}.review .who{color:var(--muted);font-size:14px}
+.sample{display:inline-block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;background:#eee;color:#666;border-radius:4px;padding:2px 6px;margin-left:6px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+summary{font-weight:600;cursor:pointer;font-size:17px}details p{color:var(--muted);margin:10px 0 0}
+.cta-band{background:var(--wood-d);color:#fff;text-align:center;padding:44px 0}
+.cta-band h2{margin:0 0 10px;font-size:clamp(24px,4.5vw,32px)}
+.cta-band .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:18px}
+.cta-band a{text-decoration:none;font-weight:800;padding:14px 22px;border-radius:12px}
+.cta-band .a1{background:var(--accent);color:#fff}.cta-band .a2{background:#fff;color:var(--ink)}
+footer{background:#14181d;color:#aab3bd;font-size:14px;padding:30px 0 40px}
+footer .demo{margin-top:14px;font-size:12px;opacity:.8}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;box-shadow:0 -4px 16px rgba(0,0,0,.15)}
+.sticky a{text-align:center;text-decoration:none;font-weight:800;padding:16px 8px;font-size:17px}
+.sticky .c{background:var(--accent);color:#fff}.sticky .q{background:var(--green);color:#fff}
+@media(min-width:900px){.sticky{display:none}body{padding-bottom:0}}
+.proj{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff}.proj .pic{height:150px;display:flex;align-items:center;justify-content:center;font-size:56px;background:linear-gradient(135deg,var(--wood) 0%,var(--wood-d) 100%);color:#fff;position:relative}.proj .tag{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;font-weight:700;padding:3px 8px;border-radius:6px}.proj .cap{padding:12px 14px;font-size:14px}.proj .cap b{display:block}</style>
+</head>
+<body>
+<div class="demo-ribbon">Sample website for a fictional company &middot; built by Legacy Business Solutions</div>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Cedar Ridge Lawn &amp; Landscape home"><span class="ico" style="width:34px;height:34px;font-size:20px;background:var(--wood);color:#fff">&#127807;</span>Cedar Ridge Lawn &amp; Landscape</a>
+  <a class="top-call" href="tel:+14692840296">&#9742; Call now</a>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="badge">&#9733; Locally owned &middot; Weekly crews in your neighborhood</span>
+    <h1>A yard you're proud of, without lifting a finger.</h1>
+    <p class="lead">Weekly mowing, new beds and sod, irrigation repair and seasonal cleanups for homes across Dallas&ndash;Fort Worth. Free walk-through, written price.</p>
+    <div class="offer">&#127793; Spring head start: book a spring install before Feb 15 and get your <b>first month of mowing free</b>.</div>
+    <a class="btn-call" href="tel:+14692840296">&#9742; Tap to call (469) 284-0296</a>
+    <div class="trust"><span>&#10003; Licensed irrigator on staff</span><span>&#10003; Same crew every visit</span><span>&#10003; No contracts</span></div>
+  </div>
+  <div class="quote" id="quote">
+    <h2>Get a free quote</h2>
+    <p class="sub">Takes 30 seconds. We text you back within minutes.</p>
+    <form id="qform" autocomplete="on">
+      <label for="n">Name</label><input id="n" name="name" required autocomplete="name">
+      <label for="p">Mobile phone</label><input id="p" name="phone" type="tel" required autocomplete="tel" inputmode="tel">
+      <label for="z">ZIP code</label><input id="z" name="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code">
+      <label for="t">What do you need?</label>
+      <select id="t" name="type"><option>Weekly lawn care</option><option>New beds, rock or mulch</option><option>Sod installation</option><option>Sprinkler repair / install</option><option>Seasonal cleanup</option><option>Something else</option></select>
+      <label for="m">Anything else? (optional)</label><textarea id="m" name="message" placeholder="About how big is the yard? Front, back or both?"></textarea>
+      <button class="btn" type="submit">Get my free quote &rarr;</button>
+      <p class="fine">By submitting you agree to be contacted by text or phone about your quote. Reply STOP to opt out.</p>
+      <div class="thanks" id="thanks" role="status"><b>Thanks! (demo)</b><br>On a live site this request lands in the owner's CRM instantly, the customer gets a text back in seconds, and the owner gets a phone alert.</div>
+    </form>
+  </div>
+</div></section>
+<section id="services"><div class="wrap">
+  <h2 class="sec">What we do</h2>
+  <p class="sec-sub">Our own crews, start to finish.</p>
+  <div class="grid g3"><div class="card"><div class="ico">&#127793;</div><h3>Weekly lawn care</h3><p>Mow, edge, blow and weed-eat on the same day every week.</p><div class="price">From $45 per visit</div></div><div class="card"><div class="ico">&#127804;</div><h3>Beds &amp; planting</h3><p>New flower beds, shrubs, rock and mulch that hold up to Texas heat.</p><div class="price">Typical: $1,200&ndash;$4,000</div></div><div class="card"><div class="ico">&#129704;</div><h3>Sod installation</h3><p>St. Augustine, Bermuda or Zoysia, graded and rolled.</p><div class="price">Typical: $1.50&ndash;$2.75 per sq ft</div></div><div class="card"><div class="ico">&#128167;</div><h3>Irrigation</h3><p>Broken heads, leaks, controller upgrades and full new systems.</p><div class="price">Most repairs: 1 visit</div></div><div class="card"><div class="ico">&#127810;</div><h3>Seasonal cleanups</h3><p>Leaves, trimming and bed refresh in fall and spring.</p><div class="price">Quoted on site</div></div><div class="card"><div class="ico">&#129704;</div><h3>Drainage &amp; rock</h3><p>French drains, dry creek beds and fixes for standing water.</p><div class="price">Quoted on site</div></div></div>
+  <p class="fine" style="margin-top:12px">Prices are sample ranges for this demo.</p>
+</div></section>
+<section class="alt" id="projects"><div class="wrap">
+  <h2 class="sec">Recent projects</h2>
+  <p class="sec-sub">A live site shows the owner's own job photos here.</p>
+  <div class="grid g3"><div class="proj"><div class="pic">&#127807;<span class="tag">Completed</span></div><div class="cap"><b>Front yard makeover</b>Plano &middot; new beds, river rock and 3 crape myrtles</div></div><div class="proj"><div class="pic">&#127807;<span class="tag">Completed</span></div><div class="cap"><b>Full sod replacement</b>Keller &middot; 4,200 sq ft Zoysia after the freeze</div></div><div class="proj"><div class="pic">&#127807;<span class="tag">Completed</span></div><div class="cap"><b>Sprinkler system rebuild</b>Frisco &middot; 6 zones, new smart controller</div></div></div>
+</div></section>
+<section id="how"><div class="wrap">
+  <h2 class="sec">How it works</h2>
+  <p class="sec-sub">Most installs are done within two weeks of your walk-through.</p>
+  <div class="grid g3 steps"><div class="card step"><h3>Free walk-through</h3><p>We look at the yard with you, measure, and talk through what you want.</p></div><div class="card step"><h3>Written plan &amp; price</h3><p>You get a simple plan and a written price. No pressure.</p></div><div class="card step"><h3>We do the work</h3><p>Our crew installs, cleans up, and sets your mowing day if you want one.</p></div></div>
+</div></section>
+<section class="alt" id="areas"><div class="wrap">
+  <h2 class="sec">Areas we serve</h2>
+  <p class="sec-sub">Dallas&ndash;Fort Worth and surrounding cities.</p>
+  <ul class="cities"><li>Dallas</li><li>Fort Worth</li><li>Arlington</li><li>Irving</li><li>Grand Prairie</li><li>Garland</li><li>Plano</li><li>Frisco</li><li>McKinney</li><li>Mesquite</li><li>Carrollton</li><li>Lewisville</li><li>Mansfield</li><li>Keller</li><li>North Richland Hills</li><li>Grapevine</li><li>Euless</li><li>Bedford</li><li>Burleson</li><li>Cedar Hill</li><li>DeSoto</li><li>Rowlett</li><li>Allen</li><li>Richardson</li></ul>
+</div></section>
+<section id="reviews"><div class="wrap">
+  <h2 class="sec">What customers say <span class="sample">Sample text</span></h2>
+  <p class="sec-sub">Example reviews written for this demo, not from real customers. A live site pulls in the owner's real Google reviews.</p>
+  <div class="grid g3"><div class="card review"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"Texted me back in minutes on a Sunday. The new beds look amazing and they hauled everything off."</p><div class="who">Sample review &middot; Plano</div></div><div class="card review"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"Same crew every week, they always close the gate, and the lawn has never looked better."</p><div class="who">Sample review &middot; Arlington</div></div><div class="card review"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>"Fixed three broken sprinkler heads and a leak in one visit. Fair price, no upsell."</p><div class="who">Sample review &middot; Mansfield</div></div></div>
+</div></section>
+<section class="alt" id="faq"><div class="wrap">
+  <h2 class="sec">Questions</h2>
+  <p class="sec-sub">Quick answers. Still curious? Just call or text.</p>
+  <details><summary>How much does weekly mowing cost?</summary><p>Most DFW yards land between $45 and $65 a visit, depending on size. Your walk-through and price are free.</p></details><details><summary>Do I have to sign a contract?</summary><p>No. Weekly service is month to month. Cancel anytime.</p></details><details><summary>When is the best time to install sod?</summary><p>Late spring through summer is ideal for warm-season grasses. Book in winter to get on the early schedule.</p></details><details><summary>Do you fix sprinklers you didn't install?</summary><p>Yes. We repair and upgrade any brand of irrigation system.</p></details><details><summary>Are you insured?</summary><p>Yes, fully insured, with a licensed irrigator on staff.</p></details>
+</div></section>
+<section class="cta-band"><div class="wrap">
+  <h2>Ready for the best yard on the street?</h2>
+  <p>Free walk-through. Written price. Spring spots fill up fast.</p>
+  <div class="row"><a class="a1" href="tel:+14692840296">&#9742; Call (469) 284-0296</a><a class="a2" href="#quote">Get a free quote</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <b style="color:#fff">Cedar Ridge Lawn &amp; Landscape</b> &middot; Dallas&ndash;Fort Worth, TX
+  <div class="demo">Demo site by Legacy Business Solutions. Cedar Ridge Lawn &amp; Landscape is a fictional company; reviews, prices and pictures are samples. The phone number rings Legacy Business Solutions, so you can try the missed-call text-back for yourself.</div>
+</div></footer>
+<nav class="sticky" aria-label="Quick actions"><a class="c" href="tel:+14692840296">&#9742; Call</a><a class="q" href="#quote">Free quote</a></nav>
+<script>document.getElementById('qform').addEventListener('submit',function(e){e.preventDefault();document.getElementById('thanks').style.display='block';this.querySelector('button').disabled=true;});</script>
+</body>
+</html>
